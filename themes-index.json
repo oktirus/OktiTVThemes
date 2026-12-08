@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "repository": "oktirus/OktiTVThemes",
+  "themes": [
+    {
+      "id": "naruto",
+      "name": "Наруто · Коноха",
+      "subtitle": "Селище Схованого Листа · 10 технік чакри та біг лісом",
+      "version": 1,
+      "minCoreVersion": 1,
+      "bytes": 14771419,
+      "sha256": "a1b1de2a06160b2d3f489a6409f05b4493c47098f60da881d7d2fee029b654ba",
+      "zipUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/v1/theme-naruto-v1.zip",
+      "previewUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/v1/preview-naruto-v1.webp",
+      "localZip": "theme-naruto-v1.zip",
+      "localPreview": "preview-naruto-v1.webp",
+      "enabled": true
+    },
+    {
+      "id": "ghibli",
+      "name": "Долина Ghibli",
+      "subtitle": "Вітер над долиною · 8 краєвидів, 6 духів та 3-геройний забіг",
+      "version": 1,
+      "minCoreVersion": 1,
+      "bytes": 8037701,
+      "sha256": "45b4e89d269e67bc8ef72c9349bf2e188c2bef7e437c2101b95ec12a5ac2dde5",
+      "zipUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/v1/theme-ghibli-v1.zip",
+      "previewUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/v1/preview-ghibli-v1.webp",
+      "localZip": "theme-ghibli-v1.zip",
+      "localPreview": "preview-ghibli-v1.webp",
+      "enabled": false
+    },
+    {
+      "id": "hogwarts",
+      "name": "Гоґвортс · Кінохроніки",
+      "subtitle": "35mm кінематографія · 8 сцен замку, 6 заклять і політ над замком",
+      "version": 1,
+      "minCoreVersion": 1,
+      "bytes": 7057840,
+      "sha256": "0258745680da9025a531153b05831ff5736ba1bdba7e1e8da002b454ac5ec519",
+      "zipUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/v1/theme-hogwarts-v1.zip",
+      "previewUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/v1/preview-hogwarts-v1.webp",
+      "localZip": "theme-hogwarts-v1.zip",
+      "localPreview": "preview-hogwarts-v1.webp",
+      "enabled": false
+    },
+    {
+      "id": "midnight",
+      "name": "Українське Різдво",
+      "subtitle": "Коляда, Святвечір, зимова кінокласика й різдвяні мелодії",
+      "version": 13,
+      "minCoreVersion": 5,
+      "bytes": 29300661,
+      "sha256": "6e296cd64e64ae8540c07b69d05c59cb3d531d0fa96e27472dd47796e20ca05a",
+      "zipUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/v2/theme-midnight-v13.zip",
+      "previewUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/v2/preview-midnight-v13.webp",
+      "localZip": "theme-midnight-v13.zip",
+      "localPreview": "preview-midnight-v13.webp",
+      "enabled": true
+    }
+  ]
+}
