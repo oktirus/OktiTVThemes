@@ -33,16 +33,16 @@
     {
       "id": "hogwarts",
       "name": "Гоґвортс · Кінохроніки",
-      "subtitle": "35mm кінематографія · 8 сцен замку, 6 заклять і політ над замком",
-      "version": 1,
-      "minCoreVersion": 1,
-      "bytes": 7057840,
-      "sha256": "0258745680da9025a531153b05831ff5736ba1bdba7e1e8da002b454ac5ec519",
-      "zipUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/v1/theme-hogwarts-v1.zip",
-      "previewUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/v1/preview-hogwarts-v1.webp",
-      "localZip": "theme-hogwarts-v1.zip",
-      "localPreview": "preview-hogwarts-v1.webp",
-      "enabled": false
+      "subtitle": "35mm кінематографія · 20 сцен замку, 6 заклять і політ над замком",
+      "version": 2,
+      "minCoreVersion": 10,
+      "bytes": 18591820,
+      "sha256": "f4b9a2ab70e66ee3b25fc59540ea9d5067be78ebdbb8c1faa38108cdce4f1875",
+      "zipUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/hogwarts-v2/theme-hogwarts-v2.zip",
+      "previewUrl": "https://github.com/oktirus/OktiTVThemes/releases/download/hogwarts-v2/preview-hogwarts-v2.webp",
+      "localZip": "theme-hogwarts-v2.zip",
+      "localPreview": "preview-hogwarts-v2.webp",
+      "enabled": true
     },
     {
       "id": "midnight",
